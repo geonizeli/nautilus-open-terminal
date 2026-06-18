@@ -1,0 +1,14 @@
+[package]
+name = "nautilus-open-terminal"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Nautilus extension for opening terminals, implemented in Rust"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+

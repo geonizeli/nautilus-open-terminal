@@ -1,0 +1,18 @@
+nautilus-open-terminal
+
+This project is a Rust and Arch Linux focused implementation of a Nautilus
+terminal-opening extension.
+
+It is based on the behavior and configuration model of:
+
+  nautilus-open-any-terminal
+  https://github.com/Stunkymonkey/nautilus-open-any-terminal
+
+Original project:
+
+  Copyright (C) 2019 Felix Buhler and contributors
+  Licensed under the GNU General Public License version 3 or later.
+
+This implementation was rewritten in Rust and targets Nautilus 4 on Arch Linux.
+No warranty is provided; see LICENSE for the GNU GPL terms.
+

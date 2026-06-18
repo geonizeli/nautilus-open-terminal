@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="com.github.geonizeli.nautilus-open-terminal.FlatpakMode">
+    <value nick="off" value="0"/>
+    <value nick="system" value="1"/>
+    <value nick="user" value="2"/>
+  </enum>
+
+  <schema id="com.github.geonizeli.nautilus-open-terminal" path="/com/github/geonizeli/nautilus-open-terminal/">
+    <key name="terminal" type="s">
+      <default>'ghostty'</default>
+      <summary>Terminal used in Nautilus</summary>
+      <description>Terminal command id used by the Nautilus Open Terminal extension.</description>
+    </key>
+
+    <key name="new-tab" type="b">
+      <default>false</default>
+      <summary>Open in a new tab</summary>
+      <description>Whether supported terminal emulators should open a new tab instead of a new window.</description>
+    </key>
+
+    <key name="custom-local-command" type="s">
+      <default>''</default>
+      <summary>Custom local terminal command</summary>
+      <description>Command used when terminal is custom. Every %s is replaced with the local path.</description>
+    </key>
+
+    <key name="custom-remote-command" type="s">
+      <default>''</default>
+      <summary>Custom remote terminal command</summary>
+      <description>Command used when terminal is custom. Every %s is replaced with the generated ssh command.</description>
+    </key>
+
+    <key name="flatpak" enum="com.github.geonizeli.nautilus-open-terminal.FlatpakMode">
+      <default>'off'</default>
+      <summary>Flatpak launch mode</summary>
+      <description>Whether to launch supported terminals through flatpak as off, system, or user.</description>
+    </key>
+  </schema>
+</schemalist>
